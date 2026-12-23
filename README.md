@@ -14,7 +14,7 @@
 
 - **Data Engineering**
   - [![dbt](https://img.shields.io/badge/dbt-FB542B?style=flat&logo=dbt&logoColor=white)](https://github.com/StanEM75/champagne-north-america-business-project) — [Create a transformation pipeline for a retailer](https://github.com/StanEM75/champagne-north-america-business-project)
-  - ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white) — SnowPro Core Certified
+  - ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white) — [Create semantic views for Cortex Analyst](https://github.com/StanEM75/champagne-north-america-business-project/tree/main/transformation/transfos/models/semantic)
   - [![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white)](https://github.com/StanEM75/Finance_Monitoring/tree/main/airflow_orchestration) — [Orchestrate tasks for retrieving financial data](https://github.com/StanEM75/Finance_Monitoring/tree/main/airflow_orchestration)
 
 - **Cloud & Platforms**
